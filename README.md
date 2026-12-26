@@ -1,0 +1,1 @@
+Accepts piped clipboard OFX bank statement blocks alongside csv pivot hints, outputting plain uncolored summary counts per transaction type.
